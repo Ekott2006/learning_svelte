@@ -13,7 +13,8 @@ export default defineConfig({
       input: 'http://localhost:5000/openapi/json',
       output: 'src/api',
       plugins: [
-        { name: "@hey-api/client-ofetch", runtimeConfigPath: "./src/hey-api.ts" }
+        { name: "@hey-api/client-ofetch", 
+          baseUrl: 'http://localhost:5000', }
       ]
     },
   }),],
